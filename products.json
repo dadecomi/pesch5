@@ -1,0 +1,2252 @@
+[
+  {
+    "id": "P1",
+    "name": "BRANZINO ALL.  300/400 g     F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "390",
+    "active": true
+  },
+  {
+    "id": "P2",
+    "name": "BRANZINO(ALL.TUR) 400/600 g  F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "83219",
+    "active": true
+  },
+  {
+    "id": "P3",
+    "name": "BRANZINO ALL. TURCHIA 300/400",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "83218",
+    "active": true
+  },
+  {
+    "id": "P4",
+    "name": "BRANZINO ALL. SPAGNA 400/600",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "85960",
+    "active": true
+  },
+  {
+    "id": "P5",
+    "name": "BRANZINO ALL. 200/300",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "41208",
+    "active": true
+  },
+  {
+    "id": "P6",
+    "name": "BRANZINO EVIS. 200/300",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "80714",
+    "active": true
+  },
+  {
+    "id": "P7",
+    "name": "BRANZINO ALL.  400/600 g     F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "5874",
+    "active": true
+  },
+  {
+    "id": "P8",
+    "name": "BRANZINO ALL. 1000/1500 g  KEFA",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "80752",
+    "active": true
+  },
+  {
+    "id": "P9",
+    "name": "BRANZINO ALL. TURCHIA 1000/1500",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "84297",
+    "active": true
+  },
+  {
+    "id": "P10",
+    "name": "BRANZINO SPINATO 4/6",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "80711",
+    "active": true
+  },
+  {
+    "id": "P11",
+    "name": "BRANZINO ALL.  600/800 g     F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "5351",
+    "active": true
+  },
+  {
+    "id": "P12",
+    "name": "BRANZINO(ALL.ESP) 600/800 g  F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "85325",
+    "active": true
+  },
+  {
+    "id": "P13",
+    "name": "BRANZINI 800-1000 CROAZIA",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "85326",
+    "active": true
+  },
+  {
+    "id": "P14",
+    "name": "BRANZINO(ALL. SP 3500/4500)",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "87490",
+    "active": true
+  },
+  {
+    "id": "P15",
+    "name": "BRANZINO(ALL.ESP)1900/2500 g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "84330",
+    "active": true
+  },
+  {
+    "id": "P16",
+    "name": "BRANZINO ALL.  800/1000 g    F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "5875",
+    "active": true
+  },
+  {
+    "id": "P17",
+    "name": "BRANZINO(ALL.ESP)1400/1800 g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "87654",
+    "active": true
+  },
+  {
+    "id": "P18",
+    "name": "BRANZINO(ALL.ESP)1100/1600 g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "84328",
+    "active": true
+  },
+  {
+    "id": "P19",
+    "name": "BRANZINO(ALL.HRV)1000/1500 g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "85327",
+    "active": true
+  },
+  {
+    "id": "P20",
+    "name": "BRANZINO ALL. TURCHIA 1500/2000",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "84298",
+    "active": true
+  },
+  {
+    "id": "P21",
+    "name": "BRANZINO ALL. 1500/2000 g    F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "80753",
+    "active": true
+  },
+  {
+    "id": "P22",
+    "name": "BRANZINO ALL. 2000 g +   TURCHIA    F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "47656",
+    "active": true
+  },
+  {
+    "id": "P23",
+    "name": "ORATA EVIS. 200/300",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "80732",
+    "active": true
+  },
+  {
+    "id": "P24",
+    "name": "ORATA ALL.  300/400 g        F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "5306",
+    "active": true
+  },
+  {
+    "id": "P25",
+    "name": "ORATA ALL. TUR. 400/600",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "83223",
+    "active": true
+  },
+  {
+    "id": "P26",
+    "name": "ORATA ALL.  400/600 g        F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "34217",
+    "active": true
+  },
+  {
+    "id": "P27",
+    "name": "ORATA ALL. CROAZIA  800/1000",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "42679",
+    "active": true
+  },
+  {
+    "id": "P28",
+    "name": "ORATA SPINATA 400/600",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "80729",
+    "active": true
+  },
+  {
+    "id": "P29",
+    "name": "ORATA ALL. TURCHIA 600/800",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "83224",
+    "active": true
+  },
+  {
+    "id": "P30",
+    "name": "ORATA ALL. TURCHIA 200/300",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "83221",
+    "active": true
+  },
+  {
+    "id": "P31",
+    "name": "ORATA ALL.  600/800 g        F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "470",
+    "active": true
+  },
+  {
+    "id": "P32",
+    "name": "ORATA ALL. 1000/1500 g       F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "81061",
+    "active": true
+  },
+  {
+    "id": "P33",
+    "name": "ORATA ALL. TUNISIA 600/800",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "73926",
+    "active": true
+  },
+  {
+    "id": "P34",
+    "name": "ORATA(ALL.HRV) 600/800 g     F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "85328",
+    "active": true
+  },
+  {
+    "id": "P35",
+    "name": "ORATA(ALL.HRV) 800/1000 g    F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "85329",
+    "active": true
+  },
+  {
+    "id": "P36",
+    "name": "ORATA ALL. TURCHIA 800/1000",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "87806",
+    "active": true
+  },
+  {
+    "id": "P37",
+    "name": "ORATA ALL. TURCHIA 1000/1500",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "89141",
+    "active": true
+  },
+  {
+    "id": "P38",
+    "name": "ORATA(ALL.HRV)1000/1500 g    F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "85330",
+    "active": true
+  },
+  {
+    "id": "P39",
+    "name": "OMBRINA BOCCADORO(ALL) 6kg+  F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "87617",
+    "active": true
+  },
+  {
+    "id": "P40",
+    "name": "OMBRINA BOCC(ALL.HRV)3/4 kg  F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "86495",
+    "active": true
+  },
+  {
+    "id": "P41",
+    "name": "OMBRINA ATL(ALL.ITA)3000/4000F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "89678",
+    "active": true
+  },
+  {
+    "id": "P42",
+    "name": "OMBRINA ALL TUR 4/6",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "89049",
+    "active": true
+  },
+  {
+    "id": "P43",
+    "name": "RICCIOLA ALL.OCEAN. 3/4",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "89629",
+    "active": true
+  },
+  {
+    "id": "P44",
+    "name": "RICCIOLA ALL. SPAGNA 4000+",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "626",
+    "active": true
+  },
+  {
+    "id": "P45",
+    "name": "RICCIOLA OCEANICA(ALL)0,8/1,0F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "87511",
+    "active": true
+  },
+  {
+    "id": "P46",
+    "name": "RICCIOLA OCEANICA(ALL)  2/3  F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "87513",
+    "active": true
+  },
+  {
+    "id": "P47",
+    "name": "OMBRINA BOCC. 500/1000",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "87020",
+    "active": true
+  },
+  {
+    "id": "P48",
+    "name": "OMBRINA ALL. CROAZIA  4/6",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "86496",
+    "active": true
+  },
+  {
+    "id": "P49",
+    "name": "OMBRINA BOCC. ALL. CORSICA 4/5",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "85357",
+    "active": true
+  },
+  {
+    "id": "P50",
+    "name": "SALMONE SUP(ALL.NOR)4/5 kg   F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "82980",
+    "active": true
+  },
+  {
+    "id": "P51",
+    "name": "SALMONE SUP. ALL. NORV. 6/7",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "82982",
+    "active": true
+  },
+  {
+    "id": "P52",
+    "name": "SALMONE SUP(ALL.NOR)5/6 kg   F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "82981",
+    "active": true
+  },
+  {
+    "id": "P53",
+    "name": "SALMONE NORV. 5/6",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "54831",
+    "active": true
+  },
+  {
+    "id": "P54",
+    "name": "SALMONE(ALL.NOR)(RTE)6/7 kg  F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "54832",
+    "active": true
+  },
+  {
+    "id": "P55",
+    "name": "SOGLIOLA ATL.(ALL.) 400/500g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "84247",
+    "active": true
+  },
+  {
+    "id": "P56",
+    "name": "ROMBO CH(ESP-PRT) 600/800 g  F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "80657",
+    "active": true
+  },
+  {
+    "id": "P57",
+    "name": "RICCIOLE DANIMARCA 2-3 KG",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "87513",
+    "active": true
+  },
+  {
+    "id": "P58",
+    "name": "ROMBO CH(ESP-PRT)1000/1500 g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "80658",
+    "active": true
+  },
+  {
+    "id": "P59",
+    "name": "ROMBO CH(ESP-PRT)1500/2000 g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "80659",
+    "active": true
+  },
+  {
+    "id": "P60",
+    "name": "ROMBO CH(ESP-PRT)2000/3000 g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "80660",
+    "active": true
+  },
+  {
+    "id": "P61",
+    "name": "ROMBO CH(ESP-PRT)3000/4000 g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Allevamento",
+    "codice": "83359",
+    "active": true
+  },
+  {
+    "id": "P62",
+    "name": "ALGA LATTUGA DI MARE SALATA1kg",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "83974",
+    "active": true
+  },
+  {
+    "id": "P63",
+    "name": "ALGA KOMBU REALE SALATA 1 kg",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "83492",
+    "active": true
+  },
+  {
+    "id": "P64",
+    "name": "ALGA NORI SALATA 1 kg",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "83493",
+    "active": true
+  },
+  {
+    "id": "P65",
+    "name": "ALGA WAKAME 1 kg",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "83977",
+    "active": true
+  },
+  {
+    "id": "P66",
+    "name": "BUCCINE COTTE                F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "82779",
+    "active": true
+  },
+  {
+    "id": "P67",
+    "name": "CAPP. 1/2 GUSCIO ATL.",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "85556",
+    "active": true
+  },
+  {
+    "id": "P68",
+    "name": "CANOLICCHI",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "81111",
+    "active": true
+  },
+  {
+    "id": "P69",
+    "name": "COZZE ARBOREA",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "83311",
+    "active": true
+  },
+  {
+    "id": "P70",
+    "name": "COZZE ESTERO SBISSATA",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "81074",
+    "active": true
+  },
+  {
+    "id": "P71",
+    "name": "COZZE EXTRA",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "46798",
+    "active": true
+  },
+  {
+    "id": "P72",
+    "name": "COZZE INTERE PAST. S/V 1 kg  F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "68436",
+    "active": true
+  },
+  {
+    "id": "P73",
+    "name": "FASOLARO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "43522",
+    "active": true
+  },
+  {
+    "id": "P74",
+    "name": "OSTRICA F. CLAIRE",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "83228",
+    "active": true
+  },
+  {
+    "id": "P75",
+    "name": "OSTRICA F. CLAIRE",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "83229",
+    "active": true
+  },
+  {
+    "id": "P76",
+    "name": "OSTRICHE BELON OO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "81753",
+    "active": true
+  },
+  {
+    "id": "P77",
+    "name": "OSTRICHE TARBOUREICH",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "83120",
+    "active": true
+  },
+  {
+    "id": "P78",
+    "name": "OSTRICA CONCAVA N.2 FRANCIA",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "85946",
+    "active": true
+  },
+  {
+    "id": "P79",
+    "name": "OSTRICA CONCAVA GILLARDEAU N.2",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "89528",
+    "active": true
+  },
+  {
+    "id": "P80",
+    "name": "OSTRICA CONCAVA GILLARDEAU N.3",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "82780",
+    "active": true
+  },
+  {
+    "id": "P81",
+    "name": "OSTRICA CONCAVA KRYSTALE N.2",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "87269",
+    "active": true
+  },
+  {
+    "id": "P82",
+    "name": "PIÈ D'ASINO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "34812",
+    "active": true
+  },
+  {
+    "id": "P83",
+    "name": "POLPA CAPPASANTA FRESCA",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "87798",
+    "active": true
+  },
+  {
+    "id": "P84",
+    "name": "POLPA CAPPASANTA DEC(FAO61)1kg",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "87497",
+    "active": true
+  },
+  {
+    "id": "P85",
+    "name": "SALICORNIA ISRAELE 1 kg",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "32084",
+    "active": true
+  },
+  {
+    "id": "P86",
+    "name": "TARTUFO/NOCE                 F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "544",
+    "active": true
+  },
+  {
+    "id": "P87",
+    "name": "VONGOLA VERACE  GR. EXTRA",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "45415",
+    "active": true
+  },
+  {
+    "id": "P88",
+    "name": "VONGOLA/LUPINO GRANDE EXTRA  F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "82209",
+    "active": true
+  },
+  {
+    "id": "P89",
+    "name": "VONGOLA VERACE(PRT)          F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "2230",
+    "active": true
+  },
+  {
+    "id": "P90",
+    "name": "PESCE GATTO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "52604",
+    "active": true
+  },
+  {
+    "id": "P91",
+    "name": "VONGOLA VERACE GRANDE        F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "550",
+    "active": true
+  },
+  {
+    "id": "P92",
+    "name": "CARPA ALLEV. ITALIA",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Frutti di mare",
+    "codice": "83644",
+    "active": true
+  },
+  {
+    "id": "P93",
+    "name": "SALMERINO ALPINO SPINATO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pesce d'acqua dolce intero e lavorato",
+    "codice": "84508",
+    "active": true
+  },
+  {
+    "id": "P94",
+    "name": "FIL.TROTA SALM.",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pesce d'acqua dolce intero e lavorato",
+    "codice": "2654",
+    "active": true
+  },
+  {
+    "id": "P95",
+    "name": "SALMERINO ALPINO GRANDE",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pesce d'acqua dolce intero e lavorato",
+    "codice": "84777",
+    "active": true
+  },
+  {
+    "id": "P96",
+    "name": "TROTA SALM. SPINATA",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pesce d'acqua dolce intero e lavorato",
+    "codice": "80738",
+    "active": true
+  },
+  {
+    "id": "P97",
+    "name": "TROTA IRIDEA SALM. GRANDE",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pesce d'acqua dolce intero e lavorato",
+    "codice": "80673",
+    "active": true
+  },
+  {
+    "id": "P98",
+    "name": "FIL.SALMERINO ALPINO P.",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pesce d'acqua dolce intero e lavorato",
+    "codice": "58312",
+    "active": true
+  },
+  {
+    "id": "P99",
+    "name": "FIL.SALMERINO ALPINO GRANDE",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pesce d'acqua dolce intero e lavorato",
+    "codice": "84778",
+    "active": true
+  },
+  {
+    "id": "P100",
+    "name": "SALMERINO ALPINO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pesce d'acqua dolce intero e lavorato",
+    "codice": "80395",
+    "active": true
+  },
+  {
+    "id": "P101",
+    "name": "FIL. STORIONE CON PELLE",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pesce d'acqua dolce intero e lavorato",
+    "codice": "5878",
+    "active": true
+  },
+  {
+    "id": "P102",
+    "name": "LUCCIO EST 4+",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pesce d'acqua dolce intero e lavorato",
+    "codice": "86051",
+    "active": true
+  },
+  {
+    "id": "P103",
+    "name": "LUCCIO EST. 2/4",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pesce d'acqua dolce intero e lavorato",
+    "codice": "80650",
+    "active": true
+  },
+  {
+    "id": "P104",
+    "name": "LUCIOPERCA 2-4",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pesce d'acqua dolce intero e lavorato",
+    "codice": "89577",
+    "active": true
+  },
+  {
+    "id": "P105",
+    "name": "FILETTI TROTA SALMONATA 800-1000",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pesce d'acqua dolce intero e lavorato",
+    "codice": "80779",
+    "active": true
+  },
+  {
+    "id": "P106",
+    "name": "FIL.TROTA BIANCA C/P",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pesce d'acqua dolce intero e lavorato",
+    "codice": "32086",
+    "active": true
+  },
+  {
+    "id": "P107",
+    "name": "TROTA SALM. GRANDE EVISC.",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pesce d'acqua dolce intero e lavorato",
+    "codice": "80778",
+    "active": true
+  },
+  {
+    "id": "P108",
+    "name": "TROTA IRIDEA SALM.EVIS450/650F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pesce d'acqua dolce intero e lavorato",
+    "codice": "80764",
+    "active": true
+  },
+  {
+    "id": "P109",
+    "name": "ACQUA DI MARE MARENTIA 20 L",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "635558",
+    "active": true
+  },
+  {
+    "id": "P110",
+    "name": "ACQUA DI MARE 5 LT",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "634958",
+    "active": true
+  },
+  {
+    "id": "P111",
+    "name": "ACQUA DI MARE MARENTIA 3LT",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "635557",
+    "active": true
+  },
+  {
+    "id": "P112",
+    "name": "ANELLI TOTANO GIG.SALAM.DEC",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "42682",
+    "active": true
+  },
+  {
+    "id": "P113",
+    "name": "CALAM.PAT.C4 SPELL.ARRIC.DEC.",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "85140",
+    "active": true
+  },
+  {
+    "id": "P114",
+    "name": "BISTECCHE TOTANO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "81168",
+    "active": true
+  },
+  {
+    "id": "P115",
+    "name": "CAVIALE CAVIAR DU CHEF 100 g",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "602837",
+    "active": true
+  },
+  {
+    "id": "P116",
+    "name": "CUORE MERLUZZO NORDICO S/P   F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "83388",
+    "active": true
+  },
+  {
+    "id": "P117",
+    "name": "FILETTI AGONE O.G. 1 kg",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "609195",
+    "active": true
+  },
+  {
+    "id": "P118",
+    "name": "FILETTO ALICE FRESCO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "41722",
+    "active": true
+  },
+  {
+    "id": "P119",
+    "name": "FILETTI ALICI MARINATE 1 kg",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "56250",
+    "active": true
+  },
+  {
+    "id": "P120",
+    "name": "FIL.BACCALA' AMMOL.SING. S/V",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "81088",
+    "active": true
+  },
+  {
+    "id": "P121",
+    "name": "FILETTI BRANZINO  140/180 g  F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "80694",
+    "active": true
+  },
+  {
+    "id": "P122",
+    "name": "FIL.BRANZINO(TUR)(PBO)100/140F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "76866",
+    "active": true
+  },
+  {
+    "id": "P123",
+    "name": "FIL. BRANZINO 180/240",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "41821",
+    "active": true
+  },
+  {
+    "id": "P124",
+    "name": "FIL. BRANZINO 100/140",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "4809",
+    "active": true
+  },
+  {
+    "id": "P125",
+    "name": "FIL.BRANZINO SQUAM. 140/160g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "80704",
+    "active": true
+  },
+  {
+    "id": "P126",
+    "name": "FIL. BRANZINO SQUAM. 110/130",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "80703",
+    "active": true
+  },
+  {
+    "id": "P127",
+    "name": "FIL.BRANZINO(TUR)(PBO)140/180F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "76867",
+    "active": true
+  },
+  {
+    "id": "P128",
+    "name": "FIL.BRANZINO SQUAM. 170/190g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "80705",
+    "active": true
+  },
+  {
+    "id": "P129",
+    "name": "FIL.CEFALO(SACCA SCARDOVARI) F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "52149",
+    "active": true
+  },
+  {
+    "id": "P130",
+    "name": "FILETTI NASELLO              F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "32088",
+    "active": true
+  },
+  {
+    "id": "P131",
+    "name": "FILETTI OMBRINA BOCCADORO    F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "81419",
+    "active": true
+  },
+  {
+    "id": "P132",
+    "name": "FIL. MERL. CARBONARO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "49840",
+    "active": true
+  },
+  {
+    "id": "P133",
+    "name": "FIL.OMBRINA  TUR 1000+",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "41473",
+    "active": true
+  },
+  {
+    "id": "P134",
+    "name": "FIL.OMBRINA BOCC(TUR)200/300gF",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "41472",
+    "active": true
+  },
+  {
+    "id": "P135",
+    "name": "FIL.ORATA(TUR)(PBI)100/140 g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "4816",
+    "active": true
+  },
+  {
+    "id": "P136",
+    "name": "FIL.ORATA(TUR)(PBI)140/180 g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "4836",
+    "active": true
+  },
+  {
+    "id": "P137",
+    "name": "FIL.ORATA SQUAM. 65/100",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "80722",
+    "active": true
+  },
+  {
+    "id": "P138",
+    "name": "FIL.ORATA  TUR. 200/250",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "41825",
+    "active": true
+  },
+  {
+    "id": "P139",
+    "name": "FIL.ORATA(TUR)(PBO)140/180 g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "76869",
+    "active": true
+  },
+  {
+    "id": "P140",
+    "name": "FIL.PLATESSA PREP.L S/P SFUSIF",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "80645",
+    "active": true
+  },
+  {
+    "id": "P141",
+    "name": "FIL.ROMBO CHIODATO 150/200 g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "30135",
+    "active": true
+  },
+  {
+    "id": "P142",
+    "name": "FIL.ROMBO CHIODATO 200/250 g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "85565",
+    "active": true
+  },
+  {
+    "id": "P143",
+    "name": "FIL.SALMONE DEC.PREMIUM (MAP)",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "89557",
+    "active": true
+  },
+  {
+    "id": "P144",
+    "name": "FIL. SALMONE",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "84289",
+    "active": true
+  },
+  {
+    "id": "P145",
+    "name": "FIL.SALMONE T/E 1400/1800 g  F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "89308",
+    "active": true
+  },
+  {
+    "id": "P146",
+    "name": "FIL.SALMONE",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "87999",
+    "active": true
+  },
+  {
+    "id": "P147",
+    "name": "FIL.SALMONE 1,0/1,4 MOWI",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "54778",
+    "active": true
+  },
+  {
+    "id": "P148",
+    "name": "FIL.SALMONE  1000/1600 g",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "85559",
+    "active": true
+  },
+  {
+    "id": "P149",
+    "name": "FIL.SALMONE  1700/2400 g     F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "85340",
+    "active": true
+  },
+  {
+    "id": "P150",
+    "name": "FIL.SALMONE READYTOEAT1,3/1,8F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "41174",
+    "active": true
+  },
+  {
+    "id": "P151",
+    "name": "FIL.BRANZINO 100/140",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "70866",
+    "active": true
+  },
+  {
+    "id": "P152",
+    "name": "TARTARE DI TONNO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "88520",
+    "active": true
+  },
+  {
+    "id": "P153",
+    "name": "FIL.RICCIOLA DEC. BOKAY",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "43921",
+    "active": true
+  },
+  {
+    "id": "P154",
+    "name": "FIL.TONNO P. GIALLA  DEC BB",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "33310",
+    "active": true
+  },
+  {
+    "id": "P155",
+    "name": "FIL.TONNO P.G.DEC.GARZ.S/V",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "88735",
+    "active": true
+  },
+  {
+    "id": "P156",
+    "name": "FIL.TONNO P.G.DEC.PREP.VASCSVF",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "89370",
+    "active": true
+  },
+  {
+    "id": "P157",
+    "name": "FIL.TONNO P.G.DEC.CRYS(P)(MAP)",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "89899",
+    "active": true
+  },
+  {
+    "id": "P158",
+    "name": "FIL.TONNO  DEC. CRYSTAL",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "89567",
+    "active": true
+  },
+  {
+    "id": "P159",
+    "name": "FILONE TONNO BOKAY",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "5554",
+    "active": true
+  },
+  {
+    "id": "P160",
+    "name": "FIL.TONNO P.G.DEC.PREMIUM(MAP)",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "87120",
+    "active": true
+  },
+  {
+    "id": "P161",
+    "name": "FIL.TONNO P.G.DEC.PREP.SEL.S/V",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "88353",
+    "active": true
+  },
+  {
+    "id": "P162",
+    "name": "FIL.TONNO P.G.DEC.(BB)GARZ.S/V",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "33311",
+    "active": true
+  },
+  {
+    "id": "P163",
+    "name": "FIL.TONNO P.G.(LKA)A S/V     F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "88884",
+    "active": true
+  },
+  {
+    "id": "P164",
+    "name": "FIL.TONNO P.G.CENTR.GARZ.S/V F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "89539",
+    "active": true
+  },
+  {
+    "id": "P165",
+    "name": "FIL.TONNO P.G.DEC.MARIN.(MAP)",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "87477",
+    "active": true
+  },
+  {
+    "id": "P166",
+    "name": "TONNO P.G.DEC.SASHIMI",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "89778",
+    "active": true
+  },
+  {
+    "id": "P167",
+    "name": "FIL. PESCE SPADA FRESCO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "89794",
+    "active": true
+  },
+  {
+    "id": "P168",
+    "name": "FIL. PESCE SPADA  DEC.",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "83329",
+    "active": true
+  },
+  {
+    "id": "P169",
+    "name": "FILONE PESCE SPADA DEC.S/V",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "83170",
+    "active": true
+  },
+  {
+    "id": "P170",
+    "name": "FILONE PESCE SPADA S/V       F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "80749",
+    "active": true
+  },
+  {
+    "id": "P171",
+    "name": "FILONE POLPO PER CARPACCIO S/V",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "56670",
+    "active": true
+  },
+  {
+    "id": "P172",
+    "name": "GAMBERO ARGENTINO LAESO 800 g",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "88363",
+    "active": true
+  },
+  {
+    "id": "P173",
+    "name": "GAMB.BOREALE LAESO150/250 900g",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "80617",
+    "active": true
+  },
+  {
+    "id": "P174",
+    "name": "GAMB.PACIFICO 150/250LAESO900g",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "85135",
+    "active": true
+  },
+  {
+    "id": "P175",
+    "name": "GAMB.TROP.JUMBO HEIPLOEG 900 g",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "83902",
+    "active": true
+  },
+  {
+    "id": "P176",
+    "name": "INSALATA MARE COTTA 1, KG",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "37460",
+    "active": true
+  },
+  {
+    "id": "P177",
+    "name": "INSALATA MARE AA COTTA 2,5 kg",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "51273",
+    "active": true
+  },
+  {
+    "id": "P178",
+    "name": "INSALATA MARE AA COTTA 5 kg",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "36281",
+    "active": true
+  },
+  {
+    "id": "P179",
+    "name": "NERO DI SEPPIA BUSTE 2X4 g",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "5367",
+    "active": true
+  },
+  {
+    "id": "P180",
+    "name": "POLPO DEC 1200-1500",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "87575",
+    "active": true
+  },
+  {
+    "id": "P181",
+    "name": "POLPO COTTO PAST. 300-500",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "54159",
+    "active": true
+  },
+  {
+    "id": "P182",
+    "name": "POLPO COTTO PAST. 500/800g S/V",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "3126",
+    "active": true
+  },
+  {
+    "id": "P183",
+    "name": "POLPO INTERO COTTO T5 (MAP)",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "48055",
+    "active": true
+  },
+  {
+    "id": "P184",
+    "name": "POLPO INTERO COTTO T6 (MAP)",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "48056",
+    "active": true
+  },
+  {
+    "id": "P185",
+    "name": "STOCCAFISSO BAGNATO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "38587",
+    "active": true
+  },
+  {
+    "id": "P186",
+    "name": "STOCCAFISSO SECCO S/V",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "45237",
+    "active": true
+  },
+  {
+    "id": "P187",
+    "name": "SURIMI SALAMOIA LAESO 900 g",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "1673",
+    "active": true
+  },
+  {
+    "id": "P188",
+    "name": "STRISCE DI TOTANO IN SALAMOIA",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "82220",
+    "active": true
+  },
+  {
+    "id": "P189",
+    "name": "TENTACOLI TOTANO SAL.",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "87898",
+    "active": true
+  },
+  {
+    "id": "P190",
+    "name": "TENTAC.POLPO COTTO  75/125gS/V",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "76704",
+    "active": true
+  },
+  {
+    "id": "P191",
+    "name": "TONNO OBESO DEC.PREMIUM (MAP)",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "89178",
+    "active": true
+  },
+  {
+    "id": "P192",
+    "name": "VENTRESCA TONNO P.G. DEC.(MAP)",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "89785",
+    "active": true
+  },
+  {
+    "id": "P193",
+    "name": "ALALUNGA ESTERO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "88697",
+    "active": true
+  },
+  {
+    "id": "P194",
+    "name": "ALALUNGA NAZ.",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Lavorato",
+    "codice": "47231",
+    "active": true
+  },
+  {
+    "id": "P195",
+    "name": "ACCIUGA/ALICE(ESTERO)        F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "43532",
+    "active": true
+  },
+  {
+    "id": "P196",
+    "name": "ACCIUGA/ALICE(ITA)           F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "519",
+    "active": true
+  },
+  {
+    "id": "P197",
+    "name": "ALICE LAMPARA",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "89799",
+    "active": true
+  },
+  {
+    "id": "P198",
+    "name": "ALICE",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "88809",
+    "active": true
+  },
+  {
+    "id": "P199",
+    "name": "ALICE LAMPARA",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "81670",
+    "active": true
+  },
+  {
+    "id": "P200",
+    "name": "BRANZINO PESC. EGY 500/1000",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "88901",
+    "active": true
+  },
+  {
+    "id": "P201",
+    "name": "CALAMARO /CACCIAROLO NAZ.",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "88699",
+    "active": true
+  },
+  {
+    "id": "P202",
+    "name": "BRANZINO 1/2 PESC. ATL.",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "80642",
+    "active": true
+  },
+  {
+    "id": "P203",
+    "name": "BERICE ATL. 800/1000",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "6183",
+    "active": true
+  },
+  {
+    "id": "P204",
+    "name": "CERNIA GIALLA MAROCCO 5/10",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "88972",
+    "active": true
+  },
+  {
+    "id": "P205",
+    "name": "CERNIA GIALLA SEN. 5/10",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "67801",
+    "active": true
+  },
+  {
+    "id": "P206",
+    "name": "CERNIA GIALLA SEN/MAR. 3/5",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "88966",
+    "active": true
+  },
+  {
+    "id": "P207",
+    "name": "GALLINELLA 2/3",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "50595",
+    "active": true
+  },
+  {
+    "id": "P208",
+    "name": "GALLINELLA 1/2",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "50594",
+    "active": true
+  },
+  {
+    "id": "P209",
+    "name": "GRANCEOLA ATL. PICC.",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "89969",
+    "active": true
+  },
+  {
+    "id": "P210",
+    "name": "GRANCEOLA ATL. GRANDE",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "89968",
+    "active": true
+  },
+  {
+    "id": "P211",
+    "name": "GRANCHIO BLU'",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "83310",
+    "active": true
+  },
+  {
+    "id": "P212",
+    "name": "DENTICE 6000+",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "76689",
+    "active": true
+  },
+  {
+    "id": "P213",
+    "name": "DENTICE 4000/6000",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "87496",
+    "active": true
+  },
+  {
+    "id": "P214",
+    "name": "DENTICE GIBB. 1000/2000",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "88868",
+    "active": true
+  },
+  {
+    "id": "P215",
+    "name": "DENTICE GIBB. 3/5",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "88112",
+    "active": true
+  },
+  {
+    "id": "P216",
+    "name": "DENTICE GIBB. MAR. 5/9",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "88113",
+    "active": true
+  },
+  {
+    "id": "P217",
+    "name": "LANZARDO/SGOMBRO /OCCHIONE",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "49255",
+    "active": true
+  },
+  {
+    "id": "P218",
+    "name": "CEFALO NAZ.",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "412",
+    "active": true
+  },
+  {
+    "id": "P219",
+    "name": "PAGELLO FRAG. 1/2",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "88926",
+    "active": true
+  },
+  {
+    "id": "P220",
+    "name": "PAGELLO/PEZZOGNA PORT. 6/8",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "89583",
+    "active": true
+  },
+  {
+    "id": "P221",
+    "name": "PAGELLO FRAG(MAR) 300/400g F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "76768",
+    "active": true
+  },
+  {
+    "id": "P222",
+    "name": "RICCIOLA 7/10",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "89481",
+    "active": true
+  },
+  {
+    "id": "P223",
+    "name": "RICCIOLA GRECIA 30/40",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "89755",
+    "active": true
+  },
+  {
+    "id": "P224",
+    "name": "RICCIOLA(MEDIT).3/5 kg",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "87567",
+    "active": true
+  },
+  {
+    "id": "P225",
+    "name": "RICCIOLA",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "85830",
+    "active": true
+  },
+  {
+    "id": "P226",
+    "name": "RICCIOLE MEDITERRANEO 6-8",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "85353",
+    "active": true
+  },
+  {
+    "id": "P227",
+    "name": "RICCIOLA ATL. 6/8",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "80654",
+    "active": true
+  },
+  {
+    "id": "P228",
+    "name": "RIOCCIOLA ATL. 3/6",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "87328",
+    "active": true
+  },
+  {
+    "id": "P229",
+    "name": "RICCIOLA 1/2 ATL.",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "87512",
+    "active": true
+  },
+  {
+    "id": "P230",
+    "name": "RICCIOLE SUD AFRICA 2-3",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "88040",
+    "active": true
+  },
+  {
+    "id": "P231",
+    "name": "ASTICE AMERICANO(CAN)        F MORTO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "80639",
+    "active": true
+  },
+  {
+    "id": "P232",
+    "name": "CERNIA(GIALLA)(TUN)(G)       F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "88596",
+    "active": true
+  },
+  {
+    "id": "P233",
+    "name": "CERNIA(GIALLA)(MRT-SEN)5/10kgF",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "88967",
+    "active": true
+  },
+  {
+    "id": "P234",
+    "name": "CERNIA GIALLA (MAR) 10/20",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "88973",
+    "active": true
+  },
+  {
+    "id": "P235",
+    "name": "CALAMARO ATL. XS",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "53608",
+    "active": true
+  },
+  {
+    "id": "P236",
+    "name": "CALAMARI MAROCCO 100-300",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "88896",
+    "active": true
+  },
+  {
+    "id": "P237",
+    "name": "GAMB. ROSA PICCOLO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "45459",
+    "active": true
+  },
+  {
+    "id": "P238",
+    "name": "PANNOCCHIA NAZ. PICCOLA",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "80984",
+    "active": true
+  },
+  {
+    "id": "P239",
+    "name": "MISTO MARE PER FRITTURA      F",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "84435",
+    "active": true
+  },
+  {
+    "id": "P240",
+    "name": "CODA ROSPO 2000-3000",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "89419",
+    "active": true
+  },
+  {
+    "id": "P241",
+    "name": "MAZZANCOLLA M",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "81866",
+    "active": true
+  },
+  {
+    "id": "P242",
+    "name": "PAGRO GR  MAR.",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "88954",
+    "active": true
+  },
+  {
+    "id": "P243",
+    "name": "PESCE SPADA INT.",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "88024",
+    "active": true
+  },
+  {
+    "id": "P244",
+    "name": "PALAMITA SP 700/1000",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "87652",
+    "active": true
+  },
+  {
+    "id": "P245",
+    "name": "TONNO ALLETTERATO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "49249",
+    "active": true
+  },
+  {
+    "id": "P246",
+    "name": "POLLAK ATL.  1/3",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "50779",
+    "active": true
+  },
+  {
+    "id": "P247",
+    "name": "TONNETTO ALLETTRATO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "2424",
+    "active": true
+  },
+  {
+    "id": "P248",
+    "name": "TONNO ALALUNGA",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "89099",
+    "active": true
+  },
+  {
+    "id": "P249",
+    "name": "TONNO ROSSO INTERO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "3590",
+    "active": true
+  },
+  {
+    "id": "P250",
+    "name": "TONNETTO STRIATO",
+    "um": "kg",
+    "barcode": "",
+    "tipo": "Pescato",
+    "codice": "38506",
+    "active": true
+  }
+]
